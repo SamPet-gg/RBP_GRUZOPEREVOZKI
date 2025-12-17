@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "last_name": "Иванов",
+    "first_name": "Иван",
+    "patronymic": "Иванович",
+    "experience": 10
+  },
+  {
+    "id": 2,
+    "last_name": "Петров",
+    "first_name": "Сергей",
+    "patronymic": "Алексеевич",
+    "experience": 5
+  },
+  {
+    "id": 3,
+    "last_name": "Тестов",
+    "first_name": "Тест",
+    "patronymic": "Тестович",
+    "experience": 25
+  }
+]
